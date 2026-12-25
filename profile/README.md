@@ -11,10 +11,11 @@ Moguri is built in the open by [Synctune](https://github.com/synctune-io), focus
 | [moguri-tui](https://github.com/moguri-dev/moguri-tui) | The terminal interface for the Moguri AI harness. |
 | [moguri-mobile-client](https://github.com/moguri-dev/moguri-mobile-client) | Moguri mobile web client via Tailscale Serve, which also powers the Android webview. | 
 | [moguri-android](https://github.com/moguri-dev/moguri-android) | Code for the Moguri android app (iOS not planned for now) - releases an unsigned APK |
+| [moguri-decision](https://github.com/moguri-dev/moguri-decision) | An experimental synthetic decision model provider-agnostic, with support for Jev, Laya, OpenAI Decision APIs and the like |
 | [moguri.synctune.it](https://github.com/moguri-dev/moguri.synctune.it) | The Moguri marketing website and temporary home of Moguri docs. |
 | [moguri-docs](https://github.com/moguri-dev/moguri-docs) | The Moguri documentation. (future, for now it lives in marketing website) |
 
-## Secondary projects
+## WIP/PoC projects
 
 | Repository | Focus |
 | --- | --- |
@@ -23,7 +24,6 @@ Moguri is built in the open by [Synctune](https://github.com/synctune-io), focus
 | [moguri-ssh](https://github.com/moguri-dev/moguri-ssh) | SSH integration for remote development. |
 | [moguri-slack](https://github.com/moguri-dev/moguri-slack) | Moguri taggable on Slack (requires moguri server). |
 | [moguri-ide](https://github.com/moguri-dev/moguri-ide) | An experimental AI-assisted IDE, with built in local model loading. |
-| [moguri-decision](https://github.com/moguri-dev/moguri-decision) | An experimental synthetic decision model provider-agnostic, with support for Jev, Laya, OpenAI Decision APIs and the like |
 
 ## Partner projects
 
